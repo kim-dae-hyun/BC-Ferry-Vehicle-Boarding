@@ -1,5 +1,7 @@
 # BC Ferry Vehicle Boarding Simulation
 
+![BC Ferry capacity allocation and dynamic reallocation model](<BC Ferry Simulator.png>)
+
 This project uses a Monte Carlo simulation to estimate how early reserved and drive-up vehicles should arrive at a BC ferry terminal to achieve a target probability of boarding a sailing.
 
 The model varies reservation on-time check-in probability and drive-up arrival rates, then identifies the latest arrival time for which boarding probability meets a configured target.
@@ -115,6 +117,7 @@ heatmap_trials = 5_000
 | File | Description |
 |---|---|
 | [`BC_Ferry_Sim.py`](BC_Ferry_Sim.py) | Monte Carlo simulation, theoretical probability calculation, and visualizations |
+| [`BC Ferry Simulator.png`](<BC Ferry Simulator.png>) | Diagram of ferry capacity allocation and dynamic reallocation |
 | [`BC_Ferry_Result.png`](BC_Ferry_Result.png) | Boarding probability chart by arrival time |
 | [`BC_Ferry_Time_Table.png`](BC_Ferry_Time_Table.png) | Recommended arrival-time heatmap |
 | [`BCFerry_A1_Poster_final.pdf`](BCFerry_A1_Poster_final.pdf) | Project analysis poster |
